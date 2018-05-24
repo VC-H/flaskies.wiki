@@ -1,7 +1,7 @@
 # Screenshots
 
 <table>
-<tr><td><img src="screenshots/hello.png" width=400></td></tr>
+<tr><td><a href="screenshots/hello.png"><img src="screenshots/hello.png" width=400></a></td></tr>
 <tr><td><code>hello.py</code></td></tr>
 <tr><td><img src="screenshots/queriesdemo.png" width=400></td></tr>
 <tr><td><code>queriesdemo.py</code></td></tr>
