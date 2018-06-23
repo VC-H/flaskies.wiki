@@ -16,4 +16,6 @@
 
 ![hello](hello.png)
 
+![smiley](smiley.png)
+
 
